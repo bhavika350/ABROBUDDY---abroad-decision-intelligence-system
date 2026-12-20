@@ -40,13 +40,7 @@ export default function StepCountry({
                   : 'glass-card border-slate-200 hover:border-[#5882E8] hover:shadow-md'
               }`}
             >
-              {/* Badge for Demo */}
-              {isUSA && (
-                <div className="absolute top-3.5 right-3.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold tracking-wide bg-emerald-500/10 text-emerald-700 border border-emerald-500/30 flex items-center gap-1">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
-                  DEMO SCENARIO
-                </div>
-              )}
+              
 
               <div>
                 {/* Flag & Name */}
