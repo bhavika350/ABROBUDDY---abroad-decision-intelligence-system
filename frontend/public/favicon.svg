@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+  <defs>
+    <linearGradient id="abroVioletGrad" x1="10" y1="30" x2="30" y2="8" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#8B7CFF" />
+      <stop offset="60%" stopColor="#A78BFA" />
+      <stop offset="100%" stopColor="#55D6BE" />
+    </linearGradient>
+  </defs>
+
+  <!-- Container -->
+  <rect width="40" height="40" rx="9" fill="#0B1020" />
+  <rect x="1" y="1" width="38" height="38" rx="8" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Coordinates -->
+  <line x1="20" y1="7" x2="20" y2="33" stroke="#1E293B" stroke-width="1" stroke-dasharray="2 2" opacity="0.6" />
+  <line x1="7" y1="20" x2="33" y2="20" stroke="#1E293B" stroke-width="1" stroke-dasharray="2 2" opacity="0.6" />
+
+  <!-- Geometric Open Book Foundation -->
+  <path d="M 9 27 C 13.5 25.5 17 27 20 29 L 20 22.5 C 17 20.5 13.5 19.5 9 20.5 Z" fill="#8B7CFF" fill-opacity="0.3" stroke="#8B7CFF" stroke-width="1.2" stroke-linejoin="round" />
+  <path d="M 31 27 C 26.5 25.5 23 27 20 29 L 20 22.5 C 23 20.5 26.5 19.5 31 20.5 Z" fill="#8B7CFF" fill-opacity="0.2" stroke="#8B7CFF" stroke-width="1.2" stroke-linejoin="round" />
+
+  <!-- Ascending Student Journey Path -->
+  <path d="M 20 24.5 C 15 18.5 21 14.5 27 10.5" stroke="url(#abroVioletGrad)" stroke-width="2.2" stroke-linecap="round" />
+  <circle cx="17" cy="18" r="1.5" fill="#55D6BE" />
+
+  <!-- Decision Beacon / Destination Point -->
+  <polygon points="27,7 28.3,10.5 31.8,10.5 29,12.5 30.2,15.5 27,13.5 23.8,15.5 25,12.5 22.2,10.5 25.7,10.5" fill="#55D6BE" />
+  <circle cx="27" cy="11.2" r="1.2" fill="#FFFFFF" />
+</svg>
